@@ -11,3 +11,7 @@ Initial executor research is based on a controlled local pilot, not a certificat
 - Transient retries and full run recovery not demonstrated by the pilot; reconcile external state and test explicitly.
 - Usage telemetry incomplete for some providers, reviewer and Advisor attribution; provider logs may contradict self-report. Cache tokens and estimated API-equivalent costs are not actual charges. Missing data is unknown.
 - ChatGPT-to-AEK MCP connectivity, human approval authentication, and concurrent independent runs require dedicated homologation. Direct GitHub issue creation has been validated; native milestone/project administration may require separate tooling.
+
+## Post-audit classification
+
+Validated in prior low-risk pilot (late November 2026, Windows, AO 0.15.7): parallel workers. Partial: native static review, permission propagation, available usage and config propagation. Unvalidated: independent concurrent AEK runs, retries/recovery, shared skills, custom reviewer test execution, ChatGPT MCP transport. Installed documentation describes per-session auto-fix of CI/review, native auto-review, merge command and bypass mode; actual disabling/enforcement has not been proven. No documented spawn dedupe key is not proof of non-idempotency. Deterministic name/lookup is a hypothesis. S-01/S-06 validate or restrict. Direct GitHub issue creation was separately verified, not an executor capability guarantee.

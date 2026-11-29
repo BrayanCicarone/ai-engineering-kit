@@ -16,3 +16,6 @@ Release criteria:
 - Verify security boundaries, cancellation, redaction and configuration preservation; restrict unsupported enforcement to low-risk/assisted modes.
 - Validate ChatGPT MCP connectivity; explicitly document any transport/access blocker and alternate CLI/MCP client path.
 - No code implementation is part of this documentation preparation.
+
+## Approved sequencing amendment
+See ROADMAP and traceability: CLI/MCP at v0.2, auth and shared persistence prerequisite, security before real agents, minimum Git/quality controls v0.5, full delivery v0.6. Historical MVP-001/013 retained; expanded items MVP-017–021. Partial or Later classification is provisional where the exact boundary was not explicitly approved; it is not permission to remove capability. Dogfooding conditional at v0.6 or later.

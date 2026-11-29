@@ -215,7 +215,7 @@ Status: approved product direction; not a claim of implemented capabilities. IDs
 
 ## Expanded MVP
 
-- **MVP-001** — Incremental delivery; original seven-milestone plan superseded by approved ten-milestone roadmap.
+- **MVP-001** — Historical original: seven incremental milestones. Superseded for release sequencing by MVP-017 (Discovery 14); retained for history.
 - **MVP-002** — CLI and MCP initial operational interfaces; REST/UI evolve on shared use cases.
 - **MVP-003** — Official Agent Orchestrator executor.
 - **MVP-004** — Feature Development first workflow.
@@ -227,7 +227,7 @@ Status: approved product direction; not a claim of implemented capabilities. IDs
 - **MVP-010** — Quality gates and independent reviews.
 - **MVP-011** — Human approvals and minimum security controls.
 - **MVP-012** — GitHub first Git provider.
-- **MVP-013** — SUPERSEDED by expanded MVP selection: dashboard, visual workflow editor, advanced agent management and metrics INCLUDED before v1.0.
+- **MVP-013** — Historical original: dashboard and visual workflow editor excluded from the functional MVP. Superseded by MVP-018 and MVP-019 after selection of expanded MVP; retained for history.
 - **MVP-014** — Homologate in a disposable low-risk lab.
 - **MVP-015** — No fork of Agent Orchestrator.
 - **MVP-016** — Public open source.
@@ -243,3 +243,26 @@ Status: approved product direction; not a claim of implemented capabilities. IDs
 - Observability: adaptive controlled.
 - Infrastructure: local-first modular.
 - MVP: expanded; backlog: progressive refinement.
+
+## Post-audit and expanded-scope records
+
+- **MVP-017** — Ten incremental milestones through v1.0, approved in Discovery 14; sequencing revised by D-01–D-03.
+- **MVP-018** — Engineering Dashboard included before v1.0.
+- **MVP-019** — Visual Workflow Editor included before v1.0.
+- **MVP-020** — Advanced agent/account management and adaptive routing included before v1.0.
+- **MVP-021** — Advanced available quota, cost and metrics management included before v1.0.
+
+## Normative operating decisions
+
+- **DEF-001** — Controlled autonomy is the default; no global permission bypass, including during recovery.
+- **DEF-002** — Policy-controlled learning; durable knowledge updates require authorized approval or explicit policy.
+- **DEF-003** — Dogfooding only after applicable real-delivery safety and quality gates; target v0.6 or later.
+- **DEF-004** — Policy-controlled agent routing; permissions and eligibility cannot be bypassed.
+- **DEF-005** — Adaptive controlled quality; critical/high findings and mandatory gates block delivery.
+- **DEF-006** — Adaptive controlled Git integration; choose strategy at planning, human merge approval.
+- **DEF-007** — Adaptive controlled observability; provenance, missing data unknown and explainable choices.
+- **DEF-008** — Progressive backlog refinement; planning epics are not execution authorization.
+- **DEF-009** — Zod for validated schemas, as recorded in Discovery 12; pin compatible version at refinement.
+- **DEF-010** — AEK owns workflow decisions; executor owns session execution only. Verify or block competing autonomy controls (D-02/D-03).
+- **DEF-011** — Human and agent identities must be effectively separated; prove approval provenance before accepting approvals (D-05/D-09).
+- **DEF-012** — CLI and MCP expose initial business operations together from v0.2, through shared authorized use cases (D-01).

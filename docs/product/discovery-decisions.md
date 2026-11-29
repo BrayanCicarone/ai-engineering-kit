@@ -20,3 +20,17 @@ Approved 2026-11-29. This is a normalized decision record, not a verbatim transc
 | 14 Backlog | Ten milestones, 16 epics, English documentation, progressive refinement; PO human approval, AI refinement/implementation/review roles. |
 
 No production access, permission bypass, or autonomous merge is implied by this approval. No implementation has been authorized by documentation preparation alone.
+
+## Approved post-audit decisions (D-01–D-09)
+
+- D-01: CLI/MCP and shared authorized use cases in v0.2.
+- D-02: Foundation threat model and security design, enforce operational controls before real agents.
+- D-03: v0.5/v0.6 separate; minimum Git/quality ports and controls v0.5; fake-only where real gates unavailable.
+- D-04: preserve historical IDs, add normative and expanded MVP IDs, classify scope/milestones; no silent reduction.
+- D-05: effective human/agent identity separation; spike before approval mechanisms.
+- D-06: complementary stack candidates; no premature approval.
+- D-07: deepen 16 accepted ADRs in PR #2; proposed ADRs for unresolved mechanisms.
+- D-08: 14 sanitized reconstruction records, PO attestation and explicit source gaps.
+- D-09: separate automation/human identities and protect main before agent implementation.
+
+See [discovery index](../discovery/README.md) and [audit disposition](../backlog/audit-disposition.md).

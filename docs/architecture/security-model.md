@@ -9,3 +9,7 @@ Restrict filesystem, processes, network, Git, database, MCP tools, credentials a
 Local API must be authenticated and not externally exposed by default. stdio alone is not human-authentication proof. Kill switch stops scheduling, requests cancellation and revokes temporary access when possible; report unconfirmed termination and preserve evidence. Audit is scoped, protected from workers, redacted, retention-configurable and local-first. Validate isolation before real/private workloads.
 
 See SEC requirements and ADR-010. Initial setup must verify rather than assume repository protection and executor capabilities.
+
+## Post-audit readiness gates
+
+Foundation threat model, distinct human/automation Git identities and main protection must be verified before agent implementation. S-02 validates human approval identity before applicable authenticated operations; S-06/S-08 validate enforcement and credentials before real agents. A same-user token or ordinary confirmation dialog is not sufficient evidence. Assisted mode means explicitly authorized, supervised, low-risk lab operations only with no privileged writes, private credentials, production or unverified approvals; abort or block when boundaries cannot be enforced. Risk classes: read-only bounded, reversible low-risk sandbox, sensitive/high-risk (requires verified enforcement and specific human approval), prohibited bypass. These operational definitions are planning constraints pending negative-test evidence.

@@ -20,3 +20,6 @@
 | EP-16 | Distribution & Release | v1.0 | Package/diagnostics, docs, recovery, security, concurrency, real provider/MCP validation, release. |
 
 Foundation is the first detailed increment. Other epics are planning placeholders, not permission to execute. Cross-cutting security, tests, interface parity and observability begin as needed. Macro dependency: Foundation -> resources/projects/demands/execution adapters -> workflow engine -> quality/Git/router/observability -> dashboard -> visual editor -> release. Refine specific dependencies before Ready.
+
+## Revised dependencies (D-01–D-03)
+EP-02 requires minimal EP-05 (CLI/MCP) and EP-09 auth in v0.2; EP-04 requires EP-12 minimal events/sync v0.3; EP-05 requires EP-09 authorization; EP-08 requires EP-09, EP-12 and minimal EP-10/11 contracts/controls v0.5. EP-12/13 initial slice v0.3/v0.4; advanced agent/metrics v0.7. EP-14 requires authenticated REST/event contracts where needed. EP-09 begins threat model v0.1, authorization v0.2, operational controls by v0.4. No automatic execution from planning epics. See ROADMAP for exit gates.

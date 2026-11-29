@@ -13,3 +13,7 @@ See SEC requirements and ADR-010. Initial setup must verify rather than assume r
 ## Post-audit readiness gates
 
 Foundation threat model, distinct human/automation Git identities and main protection must be verified before agent implementation. S-02 validates human approval identity before applicable authenticated operations; S-06/S-08 validate enforcement and credentials before real agents. A same-user token or ordinary confirmation dialog is not sufficient evidence. Assisted mode means explicitly authorized, supervised, low-risk lab operations only with no privileged writes, private credentials, production or unverified approvals; abort or block when boundaries cannot be enforced. Risk classes: read-only bounded, reversible low-risk sandbox, sensitive/high-risk (requires verified enforcement and specific human approval), prohibited bypass. These operational definitions are planning constraints pending negative-test evidence.
+
+## Foundation repository governance
+
+See [approved GOV-01–GOV-08](../governance/README.md) and [G0–G3 validation](../governance/08-validation.md). These repository controls do not establish product isolation or authorize real execution. S-08 applies before the first authenticated integration credential use (including v0.3 GitHub sync), not only agent access. Human approval and effective identity separation remain mandatory. No configuration or test result is asserted.

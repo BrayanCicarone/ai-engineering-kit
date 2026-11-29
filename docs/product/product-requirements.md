@@ -266,3 +266,7 @@ Status: approved product direction; not a claim of implemented capabilities. IDs
 - **DEF-010** — AEK owns workflow decisions; executor owns session execution only. Verify or block competing autonomy controls (D-02/D-03).
 - **DEF-011** — Human and agent identities must be effectively separated; prove approval provenance before accepting approvals (D-05/D-09).
 - **DEF-012** — CLI and MCP expose initial business operations together from v0.2, through shared authorized use cases (D-01).
+
+## Governance clarification (GOV-05, R-01)
+
+For DEF-005 and QLT-016, CRITICAL and HIGH findings always block delivery until corrected and revalidated; no exception to mandatory gates. Authorized, justified and audited exceptions are limited to MEDIUM/LOW, consistent with GOV-REV-005/006. This approved clarification controls earlier ambiguous operating-default wording; existing requirement IDs and historical text are retained. See [review policy](../governance/05-reviews-approval-merge.md).

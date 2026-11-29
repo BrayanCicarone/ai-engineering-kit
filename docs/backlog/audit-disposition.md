@@ -41,3 +41,16 @@ D-01–D-09 approved by Product Owner. Original audit covered 37 findings (0 cri
 | F-35 | Sanitized public docs, independent review pending. |
 | F-36 | No implementation claimed. |
 | F-37 | Guidance not enforcement. |
+
+## Technical investigation issue index
+
+- S-01: [#28](https://github.com/BrayanCicarone/ai-engineering-kit/issues/28) — Executor control plane
+- S-02: [#29](https://github.com/BrayanCicarone/ai-engineering-kit/issues/29) — Human approval identity
+- S-03: [#30](https://github.com/BrayanCicarone/ai-engineering-kit/issues/30) — Daemon/IPC/SQLite
+- S-04: [#31](https://github.com/BrayanCicarone/ai-engineering-kit/issues/31) — MCP transport
+- S-05: [#32](https://github.com/BrayanCicarone/ai-engineering-kit/issues/32) — Engine build-vs-embed
+- S-06: [#33](https://github.com/BrayanCicarone/ai-engineering-kit/issues/33) — Enforcement matrix
+- S-07: [#34](https://github.com/BrayanCicarone/ai-engineering-kit/issues/34) — Telemetry availability
+- S-08: [#35](https://github.com/BrayanCicarone/ai-engineering-kit/issues/35) — Credential storage
+- S-09: [#36](https://github.com/BrayanCicarone/ai-engineering-kit/issues/36) — Editor round-trip
+- [#37](https://github.com/BrayanCicarone/ai-engineering-kit/issues/37) — Foundation threat model and readiness gates.

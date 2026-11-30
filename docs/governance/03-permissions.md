@@ -36,7 +36,7 @@ R = read, RW = read/write, — = no access. App metadata read is inherent. No ac
 Specific = separate explicit human authorization and a validated restricted mechanism, not self-elevation. Human access remains subject to quality protections. Developer and Integration branches must be within assigned scope. Reviewer and QA reports are supplied to orchestrator/maintainer, not formal approvals. Independent reviewer cannot alter reviewed code. No automatic closure of issues.
 
 ## Enforcement limitations
-Contents RW can enable merges, tags, release changes and writes to other branches; PR RW can submit reviews and modify PRs; Issues RW may close issues; Actions R may expose logs/artifacts. Permissions do not by themselves distinguish endpoints, branch ownership or individual workers sharing an App. GitHub App permissions and rulesets, operating-system isolation and an independently verified intermediary/assisted human workflow must jointly enforce scope. If mandatory restrictions cannot be demonstrated, withhold the offending token/capability; an instruction or recorded policy is not enforcement. Any temporary elevation is separately authorized, scoped, revoked and audited; CI workflow edits normally require the human (Workflows write is not in the App cap). Do not claim that the App itself can prohibit release changes or PR approval with broad RW. Use distinct profiles/isolated environments or human-mediated writes when required.
+Contents RW can enable merges, tags, release changes and writes to other branches; PR RW can submit reviews and modify PRs; Issues RW may close issues; Actions R may expose logs/artifacts. Permissions do not by themselves distinguish endpoints, branch ownership or individual workers sharing an App. GitHub App permissions and rulesets, operating-system isolation and an independently verified intermediary/assisted human workflow must jointly enforce scope. If mandatory restrictions cannot be demonstrated, withhold the offending token/capability; an instruction or recorded policy is not enforcement. Any temporary elevation is separately authorized, scoped, revoked and audited; CI workflow publication uses the independently validated PD-02 human-domain mediation path. Workflows write is outside the normal App cap. Do not claim that the App itself can prohibit release changes or PR approval with broad RW. Use distinct profiles/isolated environments or human-mediated writes when required.
 
 ## Normative rules
 
@@ -54,3 +54,7 @@ Contents RW can enable merges, tags, release changes and writes to other branche
 - **GOV-PERM-012** — Restrict release publication and deployments.
 - **GOV-PERM-013** — Separate credentials between execution profiles.
 - **GOV-PERM-014** — Trace identity, session, task, profile and operation without secrets.
+
+## Post-audit application
+
+[PD-02, PD-03 and PD-05](post-audit-decisions.md) constrain effective permissions. The six baseline profiles remain. A profile row describes intended authority. Any direct grant with unproven operation-level limits remains blocked or subject to separately authorized mediation. No agent receives the elevated CI credential.

@@ -28,3 +28,9 @@ GOV-01, SEC-009, GIT-009, INT-015/019; S-02 #29, S-08 #35, R-06 #43 (integration
 - **GOV-CRED-010** — Block operations when secure authentication is unavailable.
 - **GOV-CRED-011** — Keep human credentials and authorizations outside the agent environment.
 - **GOV-CRED-012** — Require verifiable isolation, not prompt instructions alone.
+
+## Post-audit application
+
+[PD-01 and PD-03](post-audit-decisions.md) govern the hybrid isolation design and the Foundation utility. Prioritize mediation, on-demand issuance, assisted renewal, individual revocation and global App suspension. The applicable S-08 development subset is a G1 prerequisite.
+
+Inventory shared roots and inherited access. Use separate protected workspace roots and prove agents cannot read or modify human projects or human-consumed hooks, scripts and configuration. Verify the effective identity and boundaries of the executor service, UI and child processes. Prove cross-profile isolation before enabling parallel execution and independent review.

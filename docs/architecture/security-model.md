@@ -17,3 +17,5 @@ Foundation threat model, distinct human/automation Git identities and main prote
 ## Foundation repository governance
 
 See [approved GOV-01–GOV-08](../governance/README.md) and [G0–G3 validation](../governance/08-validation.md). These repository controls do not establish product isolation or authorize real execution. S-08 applies before the first authenticated integration credential use (including v0.3 GitHub sync), not only agent access. Human approval and effective identity separation remain mandatory. No configuration or test result is asserted.
+
+The Foundation [post-audit decisions](../governance/post-audit-decisions.md) separate human, development and review trust domains. The S-08 development subset gates G1. S-08 product credential evidence separately gates the earliest authenticated integration and applicable G3 activities.

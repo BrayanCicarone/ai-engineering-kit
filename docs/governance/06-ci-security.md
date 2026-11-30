@@ -40,3 +40,9 @@ Default GITHUB_TOKEN read-only; explicitly minimize per workflow/job (Contents r
 - **GOV-CI-016** — Real AI runs only with authorization.
 - **GOV-CI-017** — Control timeouts, concurrency and resource use.
 - **GOV-CI-018** — No automated publication or deployment in Foundation.
+
+## Post-audit application
+
+[PD-02](post-audit-decisions.md#pd-02--b--temporary-mediated-ci-elevation) applies before starting #22. Validate the temporary elevation in an equivalent lab, independently review the exact workflow and validation inputs before publication, supply only the authorized diff through the human-domain intermediary, and verify credential revocation and restoration. Retain ordinary PR gates and formal human merge.
+
+A verified check source and commit establish provenance of the reported result. They do not establish integrity of PR-controlled tests, scripts, configuration or dependency inputs. Independently review changes to these inputs. Verify native action pinning, action allowlists and external contributor approval at the applicable gates. Any unsupported mandatory control blocks the affected capability unless independent evidence establishes equivalent enforcement.

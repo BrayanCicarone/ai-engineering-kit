@@ -23,3 +23,12 @@ Foundation is the first detailed increment. Other epics are planning placeholder
 
 ## Revised dependencies (D-01–D-03)
 EP-02 requires minimal EP-05 (CLI/MCP) and EP-09 auth in v0.2; EP-04 requires EP-12 minimal events/sync v0.3; EP-05 requires EP-09 authorization; EP-08 requires EP-09, EP-12 and minimal EP-10/11 contracts/controls v0.5. EP-12/13 initial slice v0.3/v0.4; advanced agent/metrics v0.7. EP-14 requires authenticated REST/event contracts where needed. EP-09 begins threat model v0.1, authorization v0.2, operational controls by v0.4. No automatic execution from planning epics. See ROADMAP for exit gates.
+
+## Foundation governance gates
+
+See [GOV-08](../governance/08-validation.md) and [PD-01–PD-05](../governance/post-audit-decisions.md).
+
+- G0 (#25) covers authorized governance bootstrap and equivalent-lab evidence. Coordinate #27 and #37, the #35 development subset, and applicable targeted #28/#29/#33 checks without closing product spikes.
+- G1 gates #20 and agent implementation on evidence accepted for #25 and #37, including the applicable #35 development-credential subset and independent review isolation.
+- G2 follows initial #20 bootstrap and #21/#22. Validate PD-02 mediation before #22 workflow implementation. Activate required checks only after the checks and trusted inputs are evidenced.
+- G3 requires #28/#29/#33/#35 and other applicable product evidence. Separately, #35/#43 gate first authenticated product integration, including EP-12 GitHub sync. EP-09 owns future product broker and runtime controls. EP-16 retains human-only Foundation release authority.

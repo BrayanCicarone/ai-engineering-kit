@@ -40,3 +40,9 @@ Demand/PR, execution profile, actors and models (verified or unknown), head/base
 - **GOV-REV-014** — Delivery report mandatory.
 - **GOV-REV-015** — Integrated validation for multiple contributors.
 - **GOV-REV-016** — No approval or merge with mandatory gates pending.
+
+## Post-audit application
+
+[PD-01, PD-02 and PD-05](post-audit-decisions.md) require isolated independent review, review before elevated CI publication, and formal records only for human-accepted eligible MEDIUM/LOW operational risks. No severity permits an exception to a mandatory control.
+
+Before issuing PR-write tokens, verify an eligible human catch-all CODEOWNER, valid syntax and effective code-owner review, including cases with unmatched paths and automation-origin PRs. Record the authenticated push actor separately from displayed commit metadata. Hold a genuine human-authored PR or a PR last pushed by the sole maintainer until there is another eligible human. The Integration profile may update the base only through the verified authorized path.

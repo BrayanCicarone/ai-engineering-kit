@@ -45,3 +45,23 @@ Source: the auditor's supplied summary for head `563cc28ca8397af1cb4eacd075361e7
 | Decision precedence | MEDIUM | Governance index clarifies narrowly scoped supplementary precedence; GOV-02 explicitly identifies PD-01's refined implementation strategy. | Targeted documentary re-review |
 
 PD-06 A adds 10 human-trust bootstrap rules and pre-use integrity criteria; see [decision record](post-audit-decisions.md), [validation plan](08-validation.md), #25 and #37. The 69 main and 33 nested scenario identifiers remain unchanged and NOT RUN. No settings, credentials, source implementation or operational evidence are authorized or created by this correction.
+
+## Third targeted review corrections
+
+Source: the third independent review of `088180bea0f46512e0c21d198174e0da5941a192`, dated 2026-11-30. The reviewer reported the four previous documentation blockers resolved, PD-06 faithful, 49 equivalent translations and one minor wording issue, and one remaining MEDIUM documentation blocker GA3-01. The Product Owner approved its recommended crosswalk and supplemental criteria, the four LOW fixes and limited clarification of GA2-06–GA2-11. The correction below is documentary; independent verification of this revision remains pending.
+
+| Finding | Documentary treatment | Remaining evidence or condition |
+| --- | --- | --- |
+| GA3-01 (MEDIUM) | [33 approved objectives mapped to retained execution criteria](post-audit-validation.md#approved-objective-correspondence); five missing/partial properties explicitly covered by additions to TP-02-G, TP-07-L, TP-09 and TP-15-D; disclose prior reassignment of letters. | Targeted re-review; all tests NOT RUN; safe cleanup remains BLOCKED if no verified path. |
+| GA3-02 (LOW) | PD-CI-002 clarifies exclusive human authority to authorize elevation. | Targeted wording check. |
+| GA3-03 (LOW) | Clarify that maintainer obtains independent sanitized review from someone other than implementer. | PD-BOOT-005 evidence during authorized G0. |
+| GA3-04 (LOW) | TP-05/06 include positive authorized non-privileged agent operation. | G0 preflight/G1 evidence. |
+| GA3-05 (LOW) | Explicitly cover symlinks, junctions and other reparse points in trusted input handling and tests. | G0 preflight/G1 evidence. |
+| GA2-06 | Preserve human-assisted mediation and measure operational burden during authorized homologation; no autonomous renewal or waiver. | #25 G0/G1 operational observation, no risk accepted. |
+| GA2-07 | Explicit repository and permission set on elevated issuance; deny missing/excessive parameters; utility integrity criteria retained. | TP-02-F, TP-07 and preflight. |
+| GA2-08 | Document conditional, specifically authorized second eligible human fallback without bypass or false authorship. | PD-02; no official workflow change before proven approved path. |
+| GA2-09 | Explicit enforced remote read-only independent review; no developer credentials/workspace writes. | PD-01; T-06/T-15 before G1. |
+| GA2-10 | Update stale governance inventory references. | Documentary check. |
+| GA2-11 | Apply GOV-08 evidence fields to nested rows; explicitly confine suspension/interruption/reactivation to disposable lab. | TP-07-J/K/L and all applicable rows; NOT RUN. |
+
+GA3-06 and GA3-07 remain informational observations: human-operated issuance is consistent with the approved assisted model; the audit reported public unauthenticated access and read-only conduct, not proven OS isolation. No operational risk is accepted, no new decision or scenario ID is created, and G0–G3 release conditions are unchanged.

@@ -17,14 +17,16 @@ Status: GOV-01–GOV-08 approved by Product Owner on 2026-11-29. Scope: Foundati
 
 ## Post-audit refinement
 
-[PD-01–PD-05](post-audit-decisions.md) add 50 approved rules to the 112 GOV rules for 162 governance rules. The 211 product requirements retain their original IDs and text. See the [24-finding disposition](post-audit-disposition.md), [48 refined original scenarios](08-validation.md) and [21 additional scenarios with 33 subscenarios](post-audit-validation.md). The audit concerns documentation and operational prerequisites. Evidence and gate release remain pending.
+[PD-01–PD-06](post-audit-decisions.md) add 60 approved rules to the 112 GOV rules for 172 governance rules (50 existing PD rules translated faithfully into English, plus 10 PD-BOOT rules). The 211 product requirements retain their original IDs and text. See the [24-finding disposition](post-audit-disposition.md), [48 refined original scenarios](08-validation.md) and [21 additional scenarios with 33 subscenarios](post-audit-validation.md). The audit concerns documentation and operational prerequisites. Evidence and gate release remain pending.
 
 ## Scope and precedence
+GOV-01–GOV-08 establish the original approved baseline. PD-01–PD-06 supplement and refine it; where an explicitly approved supplementary decision modifies an earlier implementation strategy, the supplementary decision takes precedence only within its approved scope. In particular, PD-01's hybrid trust domains supersede GOV-02's initial single dedicated Windows user strategy, not its isolation or non-administration obligations. All other original requirements, mandatory controls, prohibitions and identifiers remain binding unless explicitly superseded by a recorded Product Owner decision. Supplementary decisions never authorize weakening security boundaries, waiving gates or expanding privileges. PD-06 establishes the human-led utility integrity prerequisite before dependent lab use, not permission to execute G0.
+
 GOV-05 clarifies severity ambiguity (R-01 #38): Critical and High always block; Medium/Low exceptions only explicitly authorized and audited; mandatory gates cannot be waived. No scope reduction. The approved matrices distinguish native GitHub permissions from policy: broad write tokens cannot be treated as per-operation isolation. No self-elevation. No bypass for agents. Any unresolved implementation mechanism remains proposed and gated. Decisions are based on the approved conversation; concrete settings and evidence must be checked during authorized execution. No assertion that App, rulesets, CODEOWNERS, CI, Windows accounts or scanners are configured.
 
 ## Dependencies and handoff
 - #18/#19 baseline PR #2 already merged; closure separately verified by PO.
-- #25: governance implementation after this planning PR is reviewed, accepted, merged manually and execution explicitly authorized.
+- #25: governance implementation after this planning PR is reviewed, accepted, merged manually and execution explicitly authorized. PD-06 requires the human-built, separately versioned utility and verified integrity before dependent laboratory activity.
 - #37: threat model, required along with #25 for G1; coordinate S-01 #28, S-02 #29, S-06 #33, the S-08 #35 development subset before G1, and R-06 #43 for product integration.
 - #20: blocked until G1 accepted. #21/#22: G2 pipeline/quality gates after bootstrap. PD-02 validation precedes #22.
 - #23/#24/#26/#27: module/contracts, agent guidance, issue/PR templates and environment validation aligned with approved policies. #17 owns distribution controls before public release.

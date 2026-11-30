@@ -31,4 +31,17 @@ The dispositions document the planned treatment. Operational verification and in
 | GA-23 | INFO | Integrity checks clean | Informational | Documentation integrity | Preserve rules, requirements and original validation IDs. Recheck counts, scope and links on the updated branch. |
 | GA-24 | INFO | R-06 credential gate preserved; G0 non-authorizing | G0 authorization / product integration | GOV-08 and #43 | Keep explicit authorization for execution. Evidence for product credential access precedes the earliest authenticated integration, including v0.3 sync. |
 
-See [PD-01–PD-05](post-audit-decisions.md), [GOV-08](08-validation.md) and the [TP matrix](post-audit-validation.md). Execution blockers remain open until independently evidenced and released by the authorized human. The previous audit's document-only verdict belongs to its original head. A new independent review is pending for this revision.
+See [PD-01–PD-06](post-audit-decisions.md), [GOV-08](08-validation.md) and the [TP matrix](post-audit-validation.md). Execution blockers remain open until independently evidenced and released by the authorized human. The previous audit's document-only verdict belongs to its original head. A new independent review is pending for this revision.
+
+## Second incremental audit corrections
+
+Source: the auditor's supplied summary for head `563cc28ca8397af1cb4eacd075361e73b9e8fe04` (verdict CHANGES REQUIRED). Full detailed second report and its finding IDs were not supplied; this record uses the four reported descriptions, not invented IDs. The auditor reported 15 prior findings resolved in documentation, 3 partial, 2 deferred with gates and 4 informational. The original 24-finding register above is preserved. The Product Owner approved these four corrections and PD-06. Independent targeted re-review of the new revision is pending; no operational finding is considered validated.
+
+| Reported blocker | Severity | Planned documentary correction | Evidence / gate |
+| --- | --- | --- | --- |
+| Privileged trusted-service interfaces | HIGH | PD-01/03 explicitly deny unauthorized daemon/issuer control interfaces, including local IPC and loopback; GOV-02 and validation criteria aligned. | T-03/04/06/43–45, TP-05/06/07; pre-use and G1 |
+| Agent content entering the human domain | HIGH | PD-05 requires untrusted-data handling, exact authorized scope, trusted workspace and no execution of received code; selective mediation retained. | T-40, TP-04/02/09/15; before mediation and G1 |
+| PD rule language | MEDIUM | 50 existing PD rule statements translated into English with identifiers and normative meaning preserved; independent equivalence check remains pending. | Targeted documentary re-review |
+| Decision precedence | MEDIUM | Governance index clarifies narrowly scoped supplementary precedence; GOV-02 explicitly identifies PD-01's refined implementation strategy. | Targeted documentary re-review |
+
+PD-06 A adds 10 human-trust bootstrap rules and pre-use integrity criteria; see [decision record](post-audit-decisions.md), [validation plan](08-validation.md), #25 and #37. The 69 main and 33 nested scenario identifiers remain unchanged and NOT RUN. No settings, credentials, source implementation or operational evidence are authorized or created by this correction.

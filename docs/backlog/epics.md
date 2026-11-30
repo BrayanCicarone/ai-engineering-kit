@@ -26,7 +26,7 @@ EP-02 requires minimal EP-05 (CLI/MCP) and EP-09 auth in v0.2; EP-04 requires EP
 
 ## Foundation governance gates
 
-See [GOV-08](../governance/08-validation.md) and [PD-01–PD-05](../governance/post-audit-decisions.md).
+See [GOV-08](../governance/08-validation.md) and [PD-01–PD-06](../governance/post-audit-decisions.md).
 
 - G0 (#25) covers authorized governance bootstrap and equivalent-lab evidence. Coordinate #27 and #37, the #35 development subset, and applicable targeted #28/#29/#33 checks without closing product spikes.
 - G1 gates #20 and agent implementation on evidence accepted for #25 and #37, including the applicable #35 development-credential subset and independent review isolation.

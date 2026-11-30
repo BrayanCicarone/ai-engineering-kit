@@ -58,3 +58,5 @@ Contents RW can enable merges, tags, release changes and writes to other branche
 ## Post-audit application
 
 [PD-02, PD-03 and PD-05](post-audit-decisions.md) constrain effective permissions. The six baseline profiles remain. A profile row describes intended authority. Any direct grant with unproven operation-level limits remains blocked or subject to separately authorized mediation. No agent receives the elevated CI credential.
+
+Any human-domain mediation must treat agent input as untrusted and use a trusted workspace and validated exact authorized operation, without inheriting agent hooks, Git configuration, filters, scripts or unsafe paths/links. Never execute received code in the human domain. PD-06 governs trusted utility provenance; interface and input boundaries are prerequisites to credential-bearing use. Direct tokens remain possible only where all mandatory limits are demonstrated.
